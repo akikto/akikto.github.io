@@ -1,8 +1,10 @@
 [{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.akikto.twa",
-        "sha256_cert_fingerprints": ["8C:47:D8:30:D1:BA:E4:32:91:6C:2C:BF:31:63:55:74:CE:F5:D0:3F:FC:7E:1D:C2:90:30:6A:27:50:C7:A1:75"]
-      }
-    }]
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.akikto.twa",
+    "sha256_cert_fingerprints": [
+      "65:C2:85:67:1C:A9:E3:E6:C3:72:44:33:BE:DF:11:6C:7E:D5:90:50:8F:4B:B8:B1:B0:65:42:DD:7D:A1:ED:C8"
+    ]
+  }
+}]
