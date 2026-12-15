@@ -1,6 +1,8 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.akikto.twa",
@@ -10,12 +12,17 @@
     }
   },
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.akikto.myshop",
       "sha256_cert_fingerprints": [
-        "B5:F7:25:BD:0F:54:DC:64:A9:A8:AD:1E:ED:A4:66:94:D5:72:29:75:55:B8:4D:D3:6B:0D:33:58:C1:E8:45:C4"
+        "B5:F7:25:BD:0F:54:DC:64:A9:A8:AD:1E:ED:A4:66:94:D5:72:29:75:55:B8:4D:D3:6B:0D:33:58:C1:E8:45:C4",
+        "80:6F:BA:16:27:5E:A9:A5:DC:5C:EF:DC:2A:B8:D1:D2:8F:77:A9:F7:2B:9B:8D:5B:A5:4C:CF:E3:AC:AD:41:03",
+        "94:02:7C:92:23:9D:00:51:87:D0:06:0D:B4:B5:68:4E:75:84:6E:BD:1F:33:0A:6F:42:B9:DB:A1:89:43:37:12",
+        "50:51:1A:9B:E6:FA:69:9E:73:DA:5E:88:DE:10:7A:62:35:C7:54:5B:57:FB:D4:6D:B5:2B:52:05:87:1F:B5:12"
       ]
     }
   }
